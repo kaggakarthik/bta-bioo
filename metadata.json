@@ -1,0 +1,6 @@
+{
+  "name": "BioPot Lab — Biodegradable Seedling Pot Fabrication System",
+  "description": "Engineering management system for designing, fabricating, testing, and analyzing biodegradable seedling pots made from natural fibres and waste paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
